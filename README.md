@@ -165,13 +165,10 @@ Ce projet contient la documentation et le dépôt Git configuré selon les instr
 
 | Capture | Description |
 |---|---|
-| ![Initialisation](./capt1.png) | Initialisation du dépôt Git |
-| ![Premier Commit](./cap2.png) | Ajout et commit de `third.txt` |
-| ![Deuxième Commit](./cap3.png) | Ajout et commit de `fourth.txt` |
-| ![Suppression & Log](./cap4.png) | Suppression de `third.txt`, commit et consultation du `git log` |
-| ![Capture 1](./capture1.png) | Exécution des commandes initiales |
-| ![Capture 2](./capture2.png) | Gestion des fichiers et staging |
-| ![Capture 3](./capture3.png) | Configuration globale de Git (`core.pager=cat`) |
+| ![Initialisation & 1er Commit](./capt1.png) | Initialisation du dépôt Git et premier commit |
+| ![2ème Commit](./cap2.png) | Ajout et commit de `fourth.txt` |
+| ![Suppression & Staging](./cap3.png) | Suppression de `third.txt` et mise en staging |
+| ![Configuration Globale](./capture1.png) | Validation du pager (`core.pager=cat`) et listing global |
 
 ---
 
