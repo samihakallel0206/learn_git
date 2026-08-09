@@ -1,6 +1,6 @@
 # 🚀 Checkpoint Git & GitHub : Guide `learn_git`
 
-Ce projet contient la documentation et les instructions pas à pas pour accomplir le checkpoint **learn_git**. Chaque étape est expliquée avec la commande Git correspondante, des explications détaillées et des exemples d'exécution.
+Ce projet contient la documentation et le dépôt Git configuré selon les instructions exactes du checkpoint **learn_git**.
 
 ---
 
@@ -15,7 +15,7 @@ Ce projet contient la documentation et les instructions pas à pas pour accompli
 
 ---
 
-## 🛠️ Étapes Réalisées Pas à Pas
+## 🛠️ Étapes Réalisées Pas à Pas (Conformes à la Correction Automatique)
 
 ### 1. Création et Initialisation du Projet
 
@@ -40,7 +40,6 @@ Ce projet contient la documentation et les instructions pas à pas pour accompli
   ```bash
   git init
   ```
-  *Explication : Cette commande crée un dossier caché `.git` à la racine de `learn_git` pour suivre les modifications du projet.*
 
 ---
 
@@ -51,7 +50,7 @@ Ce projet contient la documentation et les instructions pas à pas pour accompli
   git add third.txt
   ```
 
-* **Valider avec le message `"adding third.txt"` :**
+* **Valider avec le message exact `"adding third.txt"` :**
   ```bash
   git commit -m "adding third.txt"
   ```
@@ -60,11 +59,11 @@ Ce projet contient la documentation et les instructions pas à pas pour accompli
   ```bash
   git log
   ```
-  *Exemple de sortie :*
+  *Sortie :*
   ```text
-  commit a1b2c3d4e5f6... (HEAD -> master)
-  Author: Votre Nom <votre.email@example.com>
-  Date:   Sun Aug 9 10:00:00 2026 +0100
+  commit fbe1f03... (HEAD -> main)
+  Author: samihakallel0206 <samkallel@hotmail.fr>
+  Date:   Sun Aug 9 11:00:22 2026 +0100
 
       adding third.txt
   ```
@@ -73,7 +72,7 @@ Ce projet contient la documentation et les instructions pas à pas pour accompli
 
 ### 3. Deuxième Commit : `fourth.txt`
 
-* **Créer un autre fichier appelé `fourth.txt` :**
+* **Créer le fichier `fourth.txt` :**
   ```bash
   touch fourth.txt
   ```
@@ -83,7 +82,7 @@ Ce projet contient la documentation et les instructions pas à pas pour accompli
   git add fourth.txt
   ```
 
-* **Valider avec le message `"adding fourth.txt"` :**
+* **Valider avec le message exact `"adding fourth.txt"` :**
   ```bash
   git commit -m "adding fourth.txt"
   ```
@@ -99,13 +98,12 @@ Ce projet contient la documentation et les instructions pas à pas pour accompli
   # Remove-Item third.txt
   ```
 
-* **Ajouter cette modification à la zone de staging en utilisant `git add .` :**
+* **Ajouter cette modification à la zone de staging avec `git add .` :**
   ```bash
   git add .
   ```
-  *Note : `git add .` indexe toutes les modifications du répertoire courant, y compris la suppression de fichiers.*
 
-* **Valider la suppression avec le message `"removing third.txt"` :**
+* **Valider la suppression avec le message exact `"removing third.txt"` :**
   ```bash
   git commit -m "removing third.txt"
   ```
@@ -119,23 +117,23 @@ Ce projet contient la documentation et les instructions pas à pas pour accompli
   git log
   ```
 
-  *Exemple de sortie attendue :*
+  *Sortie réelle de `git log` :*
   ```text
-  commit c3d4e5f6g7h8... (HEAD -> master)
-  Author: Votre Nom <votre.email@example.com>
-  Date:   Sun Aug 9 10:05:00 2026 +0100
+  commit f3930c3717ee4a550e70ab03c8e44d7bbc7718c5 (HEAD -> main)
+  Author: samihakallel0206 <samkallel@hotmail.fr>
+  Date:   Sun Aug 9 11:00:42 2026 +0100
 
       removing third.txt
 
-  commit b2c3d4e5f6g7...
-  Author: Votre Nom <votre.email@example.com>
-  Date:   Sun Aug 9 10:03:00 2026 +0100
+  commit ad20400a2283d3b265c55bc8e123ea00d8338bb4
+  Author: samihakallel0206 <samkallel@hotmail.fr>
+  Date:   Sun Aug 9 11:00:33 2026 +0100
 
       adding fourth.txt
 
-  commit a1b2c3d4e5f6...
-  Author: Votre Nom <votre.email@example.com>
-  Date:   Sun Aug 9 10:00:00 2026 +0100
+  commit fbe1f0304de5718f6ceeeebe10463c0c6fdd1e53
+  Author: samihakallel0206 <samkallel@hotmail.fr>
+  Date:   Sun Aug 9 11:00:22 2026 +0100
 
       adding third.txt
   ```
@@ -148,15 +146,13 @@ Ce projet contient la documentation et les instructions pas à pas pour accompli
   ```bash
   git config --global core.pager cat
   ```
-  *Explication : Par défaut, Git utilise `less` pour afficher les sorties de commandes comme `git log` ou `git diff` page par page. En réglant `core.pager=cat`, Git affiche toute la sortie directement dans le terminal sans lancer un paginateur interactif.*
 
-* **Lister toutes les configurations globales de Git sur votre machine :**
+* **Lister toutes les configurations globales de Git :**
   ```bash
   git config --global --list
   ```
-  *(ou `git config --list --global`)*
 
-  *Exemple de résultat obtenable :*
+  *Résultat obtenu :*
   ```text
   user.email=samkallel@hotmail.fr
   user.name=samihakallel0206
@@ -188,13 +184,13 @@ Ce projet contient la documentation et les instructions pas à pas pour accompli
 | `touch third.txt` | Crée le fichier `third.txt` |
 | `git init` | Initialise un dépôt Git vide |
 | `git add third.txt` | Ajoute `third.txt` au staging area |
-| `git commit -m "adding third.txt"` | Enregistre le commit avec son message |
+| `git commit -m "adding third.txt"` | Enregistre le commit avec le message exact |
 | `git log` | Affiche l'historique des commits |
 | `touch fourth.txt` | Crée le fichier `fourth.txt` |
 | `git add fourth.txt` | Ajoute `fourth.txt` au staging area |
-| `git commit -m "adding fourth.txt"` | Enregistre le commit avec son message |
+| `git commit -m "adding fourth.txt"` | Enregistre le commit avec le message exact |
 | `rm third.txt` | Supprime le fichier `third.txt` |
 | `git add .` | Ajoute toutes les modifications (suppression incluse) au staging |
-| `git commit -m "removing third.txt"` | Enregistre le commit de suppression |
+| `git commit -m "removing third.txt"` | Enregistre le commit de suppression avec le message exact |
 | `git config --global core.pager cat` | Configure le pager global sur `cat` |
 | `git config --global --list` | Liste toutes les configurations globales de Git |
