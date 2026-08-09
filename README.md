@@ -12,10 +12,11 @@ Ce projet contient la documentation et le dépôt Git configuré selon les instr
 4. [Suppression et Troisième Commit](#4-suppression-et-troisième-commit)
 5. [Vérification avec `git log`](#5-vérification-avec-git-log)
 6. [Configuration Globale de Git](#6-configuration-globale-de-git)
+7. [Captures d'écran de Démonstration](#7-captures-décran-de-démonstration)
 
 ---
 
-## 🛠️ Étapes Réalisées Pas à Pas (Conformes à la Correction Automatique)
+## 🛠️ Étapes Réalisées Pas à Pas
 
 ### 1. Création et Initialisation du Projet
 
@@ -161,14 +162,14 @@ Ce projet contient la documentation et le dépôt Git configuré selon les instr
 
 ---
 
-## 📷 Captures d'écran de Démonstration
+## 📷 7. Captures d'écran de Démonstration (Flux d'Instructions)
 
-| Capture | Description |
-|---|---|
-| ![Initialisation & 1er Commit](./capt1.png) | Initialisation du dépôt Git et premier commit |
-| ![2ème Commit](./cap2.png) | Ajout et commit de `fourth.txt` |
-| ![Suppression & Staging](./cap3.png) | Suppression de `third.txt` et mise en staging |
-| ![Configuration Globale](./capture1.png) | Validation du pager (`core.pager=cat`) et listing global |
+| Fichier | Étape correspondante | Description |
+|---|---|---|
+| ![Étape 1](./capture_1.png) | **Étape 1** | Initialisation du dépôt & Premier commit (`third.txt`) |
+| ![Étape 2](./capture_2.png) | **Étape 2** | Deuxième commit (`fourth.txt`) |
+| ![Étape 3](./capture_3.png) | **Étape 3** | Suppression de `third.txt` & Staging avec `git add .` |
+| ![Étape 4](./capture_4.png) | **Étape 4** | Configuration globale (`core.pager=cat`) & Liste (`git config --global --list`) |
 
 ---
 
